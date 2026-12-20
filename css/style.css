@@ -92,12 +92,20 @@
 }
 
 .navbar .navbar-brand {
-    position: absolute;
-    padding: 0;
-    width: 170px;
-    height: 135px;
-    top: 0;
-    left: 0;
+    position: static;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 0;
+    margin-right: 24px;
+    width: auto;
+    height: auto;
+}
+.navbar .navbar-brand img {
+    height: 64px; /* adjust between 56px–72px to match your navbar height */
+    width: auto;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
 }
 
 .navbar .navbar-nav .nav-link {
@@ -125,8 +133,7 @@
 
 @media (max-width: 991.98px) {
     .navbar .navbar-brand {
-        width: 126px;
-        height: 100px;
+        height: 52px;
     }
 
     .navbar .navbar-nav .nav-link  {
@@ -641,12 +648,7 @@ a:hover {
 
 @media (max-width: 768px) {
     .product-category-float {
-        display: flex;
-        right: 15px;
-        top: auto;
-        bottom: 160px; /* sits ABOVE WhatsApp */
-        transform: none;
-        gap: 10px;
+        display: none !important;
     }
 
     .category-dot {
